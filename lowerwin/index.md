@@ -6,7 +6,7 @@ title: LowerWin – Polityka prywatności / Privacy Policy
 
 *Obowiązuje od 11 grudnia 2026 r.*
 
-Ta polityka dotyczy gry **LowerWin** (Android, identyfikator `com.n9ull.lowerwin`). Administratorem danych jest Karol Kaczorowski (KAKI DEV). Kontakt: [galaxey7@gmail.com](mailto:galaxey7@gmail.com).
+Ta polityka dotyczy gry **LowerWin** (Android, identyfikator `com.n9ull.lowerwin`). Administratorem danych jest Karol Kaczorowski (KAKI DEV). Kontakt: [kakidev.pl@gmail.com](mailto:kakidev.pl@gmail.com).
 
 ## Dane, które zostają na Twoim urządzeniu
 
@@ -38,7 +38,7 @@ Gra nie jest skierowana do dzieci poniżej 13 lat i świadomie nie zbieramy ich 
 
 ## Twoje prawa
 
-Masz prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przeniesienia i wniesienia sprzeciwu, a także prawo do skargi do Prezesa Urzędu Ochrony Danych Osobowych. Dane lokalne usuniesz, odinstalowując grę lub czyszcząc jej dane. Dane w Usługach gier Play usuniesz w ustawieniach konta Google Play Games. W innych sprawach napisz na [galaxey7@gmail.com](mailto:galaxey7@gmail.com).
+Masz prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przeniesienia i wniesienia sprzeciwu, a także prawo do skargi do Prezesa Urzędu Ochrony Danych Osobowych. Dane lokalne usuniesz, odinstalowując grę lub czyszcząc jej dane. Dane w Usługach gier Play usuniesz w ustawieniach konta Google Play Games. W innych sprawach napisz na [kakidev.pl@gmail.com](mailto:kakidev.pl@gmail.com).
 
 ## Zmiany
 
@@ -50,7 +50,7 @@ O zmianach tej polityki informujemy na tej stronie, aktualizując datę na górz
 
 *Effective 11 December 2026*
 
-This policy covers the game **LowerWin** (Android, package `com.n9ull.lowerwin`). The data controller is Karol Kaczorowski (KAKI DEV). Contact: [galaxey7@gmail.com](mailto:galaxey7@gmail.com).
+This policy covers the game **LowerWin** (Android, package `com.n9ull.lowerwin`). The data controller is Karol Kaczorowski (KAKI DEV). Contact: [kakidev.pl@gmail.com](mailto:kakidev.pl@gmail.com).
 
 ## Data that stays on your device
 
@@ -82,7 +82,7 @@ The game is not directed at children under 13 and we do not knowingly collect th
 
 ## Your rights
 
-You have the right to access, correct, delete, restrict, port and object to the processing of your data, and to complain to a data protection authority (in Poland: Prezes Urzędu Ochrony Danych Osobowych). Delete local data by uninstalling the game or clearing its data. Delete Play Games data in your Google Play Games account settings. For anything else, email [galaxey7@gmail.com](mailto:galaxey7@gmail.com).
+You have the right to access, correct, delete, restrict, port and object to the processing of your data, and to complain to a data protection authority (in Poland: Prezes Urzędu Ochrony Danych Osobowych). Delete local data by uninstalling the game or clearing its data. Delete Play Games data in your Google Play Games account settings. For anything else, email [kakidev.pl@gmail.com](mailto:kakidev.pl@gmail.com).
 
 ## Changes
 
