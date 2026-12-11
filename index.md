@@ -6,4 +6,4 @@ title: KAKI DEV – Polityki prywatności / Privacy policies
 
 - [LowerWin](./lowerwin/)
 
-Kontakt / Contact: [galaxey7@gmail.com](mailto:galaxey7@gmail.com)
+Kontakt / Contact: [kakidev.pl@gmail.com](mailto:kakidev.pl@gmail.com)
